@@ -13,7 +13,7 @@ over the API, there are no servers to manage, and results export to JSON, CSV or
 | Scraper | What it gets you |
 |---|---|
 | [Google Ads Scraper & Domain Checker](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) | Checks which websites on your list run Google Ads, or used to, with ad count, last-shown date, format and ad link, by country. [Developer docs](https://github.com/mujahidalkausari/google-ads-transparency-scraper-api) |
-| [Google Ads Creatives Scraper](https://apify.com/alkausari_mujahid/google-ads-creatives-scraper) | Every ad for a list of domains or advertisers, with format, last-shown date, preview and link |
+| [Google Ads Listings Scraper](https://apify.com/alkausari_mujahid/google-ads-listings-scraper) | Every Google ad a website, brand or advertiser runs, with format, first and last shown dates, days shown, preview and link, by country, platform and date |
 | [Facebook Ads Library Scraper](https://apify.com/alkausari_mujahid/facebook-ads-library-scraper) | Facebook and Instagram ads by keyword, Page or Ad Library link, with text, images, videos, dates and platforms |
 
 ### Marketplaces and e-commerce
